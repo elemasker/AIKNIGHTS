@@ -1,0 +1,17 @@
+Third-party component source / 第三方组件源码 / 第三者コンポーネントのソース
+
+Godot Engine 4.7.2.stable.official.ed1daf0bf
+Component: CA certificates
+Copyright: Mozilla Contributors
+License: Mozilla Public License 2.0 (MPL-2.0)
+License text: Mozilla-MPL-2.0.txt
+Upstream source filename: thirdparty/certs/ca-bundle.crt
+Local unchanged copy: Godot-CA-ca-bundle.crt.txt
+Source commit: ed1daf0bf001b61586d9930840f2f1394092c079
+SHA-256: 33a22c7286f7752131636a11fb9feb3fb12ecd02f1a9b3e54e5901349d37362e
+Upstream source: https://github.com/godotengine/godot/blob/ed1daf0bf001b61586d9930840f2f1394092c079/thirdparty/certs/ca-bundle.crt
+Direct download: https://raw.githubusercontent.com/godotengine/godot/ed1daf0bf001b61586d9930840f2f1394092c079/thirdparty/certs/ca-bundle.crt
+
+中文：本版本的组件源文件可在本目录或上游下载地址获取，适用 MPL 2.0。
+English: The corresponding component source is available in this directory and from the upstream download under MPL 2.0.
+日本語：対応するコンポーネントのソースは、このディレクトリまたは上流の配布元から MPL 2.0 に基づき取得できます。
