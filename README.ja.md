@@ -51,10 +51,10 @@
 
 ## ダウンロード
 
-GitHubの **Releases** で最新の公開ベータ版を開き、**Assets** から対応するファイルを選んでください。
+以下のファイル名をクリックすると、公開ベータ版 0.1.4 をダウンロードできます。更新内容は [Releases](https://github.com/elemasker/AIKNIGHTS/releases) をご覧ください。
 
-- **Windows x64** · `AIKNIGHTS-Windows-x64.exe` を実行してください。
-- **Android ARM64** · `AIKNIGHTS-Android-arm64.apk` を端末にインストールしてください。
+- **Windows x64** · [AIKNIGHTS-Windows-x64.exe](https://github.com/elemasker/AIKNIGHTS/releases/download/v0.1.4/AIKNIGHTS-Windows-x64.exe) を実行してください。
+- **Android ARM64** · [AIKNIGHTS-Android-arm64.apk](https://github.com/elemasker/AIKNIGHTS/releases/download/v0.1.4/AIKNIGHTS-Android-arm64.apk) を端末にインストールしてください。
 
 初回起動時に表示言語とボイス言語を選べます。画面表示は簡体字中国語、英語、日本語に対応しています。更新前にゲームを終了し、Androidでは既存アプリに上書きインストールしてください。
 

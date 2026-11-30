@@ -55,12 +55,12 @@
 
 <img src="media/branding/app-icon.png" width="56" height="56" align="right" alt="星环防线游戏图标">
 
-在 GitHub 仓库的 **Releases** 中打开最新的公开测试版，在 **Assets** 下选择平台对应的游戏文件。
+点击下表中的文件名即可下载公开测试版 0.1.4。版本说明见 [Releases](https://github.com/elemasker/AIKNIGHTS/releases)。
 
 | 平台 | 下载文件 | 开始游戏 |
 | --- | --- | --- |
-| Windows x64 | `AIKNIGHTS-Windows-x64.exe` | 下载后直接运行。 |
-| Android ARM64 | `AIKNIGHTS-Android-arm64.apk` | 下载后在设备上安装。 |
+| Windows x64 | [AIKNIGHTS-Windows-x64.exe](https://github.com/elemasker/AIKNIGHTS/releases/download/v0.1.4/AIKNIGHTS-Windows-x64.exe) | 下载后直接运行。 |
+| Android ARM64 | [AIKNIGHTS-Android-arm64.apk](https://github.com/elemasker/AIKNIGHTS/releases/download/v0.1.4/AIKNIGHTS-Android-arm64.apk) | 下载后在设备上安装。 |
 
 首次启动可分别设置界面与语音。界面支持简体中文、英语和日语。更新前请退出游戏，Android 可直接覆盖安装。
 

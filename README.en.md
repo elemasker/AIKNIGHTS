@@ -51,10 +51,10 @@ In the deepwater harbor, electronic fog throws navigation and radio acknowledgme
 
 ## Download
 
-Open the latest public beta under **Releases** and choose a file under **Assets**.
+Download public beta 0.1.4 using the links below. See [Releases](https://github.com/elemasker/AIKNIGHTS/releases) for release notes.
 
-- **Windows x64** · Run `AIKNIGHTS-Windows-x64.exe`.
-- **Android ARM64** · Install `AIKNIGHTS-Android-arm64.apk` on your device.
+- **Windows x64** · Run [AIKNIGHTS-Windows-x64.exe](https://github.com/elemasker/AIKNIGHTS/releases/download/v0.1.4/AIKNIGHTS-Windows-x64.exe).
+- **Android ARM64** · Install [AIKNIGHTS-Android-arm64.apk](https://github.com/elemasker/AIKNIGHTS/releases/download/v0.1.4/AIKNIGHTS-Android-arm64.apk) on your device.
 
 Choose your interface and voice languages on first launch. The interface supports Simplified Chinese, English, and Japanese. Close the game before updating. On Android, install the update over the existing app.
 
