@@ -60,14 +60,12 @@ Choose your interface and voice languages on first launch. The interface support
 
 ## Fan Works
 
-We welcome non-commercial fan art, video edits, and guides about AIKNIGHTS. Underlying character designs, brand marks, and other third-party materials remain subject to their respective permissions.
+We welcome non-commercial fan art, video edits, and guides about AIKNIGHTS.
 
 A non-profit fan game by **A504 STUDIO · 桧木H1nOKl**.
 
-## Media and Licenses
+## Game Media
 
 - [Character artwork](media/portraits/README.md) · 49 operator portraits, 9 elite outfits, and Seed in full-size PNG.
 - [Soundtrack](media/audio/README.md#soundtrack) · 37 OGG tracks, including the [opening theme](media/audio/music/neoring-opening.ogg).
 - [Sound effects](media/audio/README.md#sound-effects) · 155 WAV clips for battles and menus.
-
-[Third-party licenses and credits](third-party/THIRD_PARTY_NOTICES.txt) · [Godot CA certificate bundle source](third-party/ThirdParty-Sources.txt)

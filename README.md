@@ -66,18 +66,16 @@
 
 ## 同人创作
 
-欢迎围绕《星环防线》创作非商业同人插画、视频剪辑与攻略。角色原设、品牌标识和其他第三方素材适用各自的许可。
+欢迎围绕《星环防线》创作非商业同人插画、视频剪辑与攻略。
 
 本作由 **A504 STUDIO · 桧木H1nOKl** 制作，是一款非营利二创游戏。
 
 <a name="media"></a>
 
-## 素材与许可
+## 游戏素材
 
 | 素材 | 内容 |
 | --- | --- |
 | [角色立绘](media/portraits/README.md) | 49 张干员立绘、9 张进阶外观、1 张 Seed 立绘，原尺寸 PNG。 |
 | [游戏原声](media/audio/README.md#soundtrack) | 37 首 OGG 配乐。可以从开屏曲 [《远星未眠》](media/audio/music/neoring-opening.ogg) 听起。 |
 | [战斗与界面音效](media/audio/README.md#sound-effects) | 155 条 WAV 音效，涵盖部署、干员与敌人动作、战斗命中和界面交互。 |
-
-[第三方许可与署名](third-party/THIRD_PARTY_NOTICES.txt) · [Godot CA 证书组件源码](third-party/ThirdParty-Sources.txt)

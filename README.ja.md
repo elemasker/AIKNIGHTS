@@ -60,14 +60,12 @@
 
 ## 二次創作
 
-『星环防卫线』を題材にした非営利のファンアート、動画、攻略記事などを歓迎します。キャラクター原案、ブランドのロゴや名称、その他の第三者素材には、それぞれの利用条件が適用されます。
+『星环防卫线』を題材にした非営利のファンアート、動画、攻略記事などを歓迎します。
 
 制作 **A504 STUDIO · 桧木H1nOKl**。非営利の二次創作ゲームです。
 
-## 素材とライセンス
+## ゲーム素材
 
 - [キャラクターイラスト](media/portraits/README.md) · オペレーター立ち絵49点、昇進衣装9点、Seedの立ち絵を原寸PNGで収録。
 - [サウンドトラック](media/audio/README.md#soundtrack) · [オープニング曲](media/audio/music/neoring-opening.ogg)を含むOGG全37曲。
 - [効果音](media/audio/README.md#sound-effects) · 戦闘やメニューの効果音をWAVで155点収録。
-
-[第三者ライセンスと著作権表示](third-party/THIRD_PARTY_NOTICES.txt) · [Godot CA 証明書バンドルのソース](third-party/ThirdParty-Sources.txt)
